@@ -2,6 +2,8 @@
 
 > Draft Nostr message formats and a TypeScript reference implementation for game definitions and portable game controllers.
 
+Needs: Node.js or a browser, or Swift/Kotlin renderers; a draft spec not on npm. No network needed; publishing discovery events uses Nostr relays and a Nostr key. No money.
+
 ## Documentation
 
 - [Reading and implementation guide](https://github.com/forgesworn/nostr-game-controller/blob/main/README.md): Current status and repository entry points.

@@ -5,6 +5,8 @@ artwork, players, scoring, capabilities and `controller.profile`. Joystick is a
 consumer of that controller section. The publisher game and catalogue read the
 same definition, instead of maintaining a separate controller-discovery identity.
 
+**Needs:** Node.js or a browser, or Swift/Kotlin renderers; a draft spec not on npm. No network needed; publishing discovery events uses Nostr relays and a Nostr key. No money.
+
 - [Game definition proposal](NIP-XX-game-definitions.md), [schema](game-definition.schema.json) and [complete example](examples/rocket-rally-game.json).
 - [Controller section](NIP-XX-game-controllers.md), [schema](controller-profile.schema.json) and [profile example](examples/rocket-rally.json).
 - [Live session binding](session-v2.md); high-frequency input and private pairing credentials are not published on Nostr.
